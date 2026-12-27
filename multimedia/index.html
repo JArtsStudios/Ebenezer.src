@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multimedia</title>
+
+  <link rel="stylesheet" href="../css/multimedia.css" />
+  <link rel="icon" href="../img/logo pequeño.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <!-- Topbar -->
+  <header class="topbar" id="top">
+    <a class="back" href="../inicio/" aria-label="Salir">
+      <i class="fa-solid fa-arrow-left"></i>
+      <span>Salir</span>
+    </a>
+
+
+
+
+  </header>
+
+  <!-- HERO (banner del canal por JS en background) -->
+  <section class="hero">
+    <div id="channelHeader" class="hero-banner">
+      <div class="hero-fade"></div>
+
+      <div class="hero-content">
+        <p class="hero-kicker">EBENEZER SRC HN</p>
+        <h1 class="hero-title">MULTIMEDIA</h1>
+        <p class="hero-sub">Explora transmisiones, videos y podcasts.</p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#liveSection">
+            <i class="bi bi-broadcast"></i> En Vivo
+          </a>
+          <a class="btn" href="#videosSection">
+            <i class="bi bi-play-circle-fill"></i> Videos
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tabs Sticky -->
+  <nav class="tabs">
+    <div class="tabs-inner">
+      <a class="tab" href="#liveSection"><i class="bi bi-broadcast"></i></i> En Vivo</a>
+      <a class="tab" href="#videosSection"><i class="bi bi-play-circle-fill"></i> Videos</a>
+      <a class="tab" href="#pastStreamsSection"><i class="bi bi-clock-history"></i></i> Transmisiones Pasadas</a>
+      <a class="tab" href="#podcastsSection"><i class="bi bi-mic-fill"></i>Podcasts</a>
+    </div>
+  </nav>
+
+  <!-- CONTENT -->
+  <main class="wrap">
+
+    <section id="liveSection" class="section">
+      <div class="section-head">
+        <h2><i class="bi bi-broadcast"></i> En Vivo</h2>
+        <a class="mini" href="#top"><i class="bi bi-caret-up-fill"></i></a>
+      </div>
+      <div id="live" class="grid"></div>
+    </section>
+
+    <section id="videosSection" class="section">
+      <div class="section-head">
+        <h2><i class="bi bi-play-circle-fill"></i> Videos</h2>
+        <a class="mini" href="#top"><i class="bi bi-caret-up-fill"></i></a>
+      </div>
+      <div id="videos" class="grid"></div>
+    </section>
+
+    <section id="pastStreamsSection" class="section">
+      <div class="section-head">
+        <h2><i class="bi bi-clock-history"></i> Transmisiones Pasadas</h2>
+        <a class="mini" href="#top"><i class="bi bi-caret-up-fill"></i></a>
+      </div>
+      <div id="pastStreams" class="grid"></div>
+    </section>
+
+    <section id="podcastsSection" class="section">
+      <div class="section-head">
+        <h2><i class="bi bi-mic-fill"></i> Podcasts</h2>
+        <a class="mini" href="#top"><i class="bi bi-caret-up-fill"></i></a>
+      </div>
+      <div id="podcasts" class="grid"></div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="fbrand">
+        <h3>EBENEZER SRC HN</h3>
+        <p>Somos una Iglesia bendecida prosperada en victoria y agradecida</p>
+      </div>
+
+      <div class="flinks">
+        <a href="../inicio/">Inicio</a>
+        <a href="../ministerio/">Ministerio</a>
+        <a href="../escuela/">Escuela</a>
+        <a href="../oraciones/">Oraciones</a>
+        <a href="../eventos/">Eventos</a>
+        <a href="../social/">Social</a>
+      </div>
+
+      <div class="fsocial">
+        <p class="muted">Redes</p>
+        <div class="fsocial-row">
+          <a href="https://www.facebook.com/Ebenezersantaritacopan" aria-label="Facebook">
+            <img src="../img/icono facebook.png" alt="facebook-icon">
+          </a>
+          <a href="https://www.instagram.com/ebenezer_santa_rita_copan_hn/" aria-label="Instagram">
+            <img src="../img/icono instagram.png" alt="instagram-icon">
+          </a>
+          <a href="https://www.threads.net/@ebenezer_santa_rita_copan_hn?xmt=AQGzwkF8ilaiVWQnhKauaFZZdUW4i6pKcwABdJqOOzmhl7M" aria-label="Threads">
+            <img src="../img/icono Threads.png" alt="threads-icon">
+          </a>
+          <a href="https://youtube.com/@ebenezersantarita?si=Jx77Lc7kCwpXxxap" aria-label="YouTube">
+            <img src="../img/icono youtube.png" alt="youtube-icon">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="creditos">
+        <h3>Sitio-Web desarrollado por: <br> J Arts Studio</h3>
+        <a href="https://jartsstudios.github.io/J-Arts-Studios/">©J Arts Studios 2024</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/multimedia.js"></script>
+  <script src="../js/buscador.js"></script>
+</body>
+</html>

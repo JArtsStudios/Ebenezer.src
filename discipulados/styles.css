@@ -1,0 +1,57 @@
+body {
+  margin:0;
+  font-family:sans-serif;
+  background:#0f172a;
+  color:#fff;
+}
+
+.app {
+  display:grid;
+  grid-template-columns:250px 1fr;
+  height:100vh;
+}
+
+.sidebar {
+  background:#020617;
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.sidebar button {
+  padding:10px;
+  border:none;
+  background:#f59e0b;
+  cursor:pointer;
+}
+
+.btn-bar {
+  padding:10px;
+  border:none;
+  background:#1e293b;
+  color:white;
+  cursor:pointer;
+}
+
+.btn-bar.active {
+  background:#f59e0b;
+  color:black;
+}
+
+.content {
+  padding:20px;
+  overflow:auto;
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+  gap:15px;
+}
+
+.grupo-card {
+  background:#1e293b;
+  padding:15px;
+  border-radius:10px;
+}
